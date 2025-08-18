@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>REST 첫 요청</title>
+</head>
+<body>
+    
+</body>
+<script>
+    const getDatas = async () => {
+        const response = await fetch("http://localhost:8000/api/user/1");
+        const datas = await response.json();
+        return datas;
+    }
+
+    getDatas()
+    .then(console.log)
+    .catch(console.error)
+    
+</script>
+</html>
